@@ -1,0 +1,14 @@
+name: infor_safety
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - pyqt5
+  - pytest
+  - pytest-cov
+  - click
+  - tabulate
+  - pip
+  - pip:
+    - mypy
